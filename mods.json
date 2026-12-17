@@ -2,7 +2,10 @@
   "format": 1,
   "mods": [
     {
-      "name": {"en": "StarCraft: Remastered", "ko": "스타크래프트: 리마스터"},
+      "name": {
+        "en": "StarCraft: Remastered",
+        "ko": "스타크래프트: 리마스터"
+      },
       "repository": "fogofwarlabs/sc4j-scr",
       "description": {
         "en": "StarCraft: Remastered for SC4J. Requires StarCraft: Remastered.",
@@ -10,7 +13,10 @@
       }
     },
     {
-      "name": {"en": "SC:R Enhanced", "ko": "SC:R Enhanced"},
+      "name": {
+        "en": "SC:R Enhanced",
+        "ko": "SC:R Enhanced"
+      },
       "repository": "fogofwarlabs/sc4j-scr-enhanced",
       "description": {
         "en": "SC:R mod with convenience and extension features. Requires StarCraft: Remastered.",
@@ -18,7 +24,10 @@
       }
     },
     {
-      "name": {"en": "SC:R Crossover", "ko": "SC:R Crossover"},
+      "name": {
+        "en": "SC:R Crossover",
+        "ko": "SC:R Crossover"
+      },
       "repository": "fogofwarlabs/sc4j-scr-crossover",
       "description": {
         "en": "SC:R mod clone with two added units. Requires StarCraft: Remastered. Unity-chan: © Unity Technologies Japan/UCL (Unity-chan License 3.0).",
